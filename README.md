@@ -23,7 +23,4 @@ Cześć, jestem Miłosz - fun programowania i nowych technologii. Zapraszam do p
 Dziękuję za odwiedzenie mojego profilu! 🌟
 
 
-<!---
-batsnuff/batsnuff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<a href="https://app.daily.dev/bts"><img src="https://api.daily.dev/devcards/v2/dZElVdoez9pwFwvdNhIyL.png?type=wide&r=3eh" width="652" alt="Milosz's Dev Card"/></a>
