@@ -1,26 +1,33 @@
-# Witaj na moim profilu GitHub! 👋
+# Hi, I'm Miłosz 👋
 
-Cześć, jestem Miłosz - fun programowania i nowych technologii. Zapraszam do przejrzenia mojego repozytorium, gdzie znajdziesz różnorodne projekty, w których rozwijam swoje umiejętności.
+**Manual QA / Software Tester** based in Hamburg, Germany. I test web applications and APIs, write clear bug reports and test cases, and build my own games and tools — which means I know how software breaks from both sides of the screen.
 
-## 🚀 Moje umiejętności
-- **Języki programowania:** Python, JavaScript
-- **Technologie webowe:** HTML, CSS, React
-- **Systemy operacyjne:** Linux
-- **Testowanie:** Jira, Postman
+## 🧪 Testing toolbox
 
-## 🌱 Obecnie uczę się
-- **Automatyzacji testów:** Kurs "tester automatyzujący w języku Python"
-- **Rozwijam umiejętności w:** Backend development
+- **Manual testing** — exploratory testing, regression checklists, test cases, bug reports
+- **API testing** — Postman collections with `pm.test` assertions (status, response time, body content)
+- **Test management** — Jira
+- **Automation (growing)** — Python + Playwright, GitHub Actions
 
-## 📂 Moje przykładowe projekty
-- [NFT-Showcase](https://batsnuff.github.io/NFT-Showcase/): Oto moja galeria NFT zdigitalizowanych kolekcji popularnych figurek Funko Pop. Strona ma przyjemny design i jest łatwa w obsłudze, a w przyszłości będzie rozbudowana o sekcje z subiektywnie wybranymi grami wykorzystującymi technologię NFT.
-- [Site 'bout me](https://batsnuff.github.io/homepage/): Miloverse to prosta strona internetowa - ... jeszcze 😏 dowiesz się tu co mnie interesuje, bawi i cieszy. Znajdziesz też playliste aktualnie ulubionych piosenek, odkrywających mnie więcej.
+## 🛠️ Also in my stack
 
-## 📫 Skontaktuj się ze mną
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/miłosz-szczepaniak-1708b9178/)
-- Telegram: [Telegram](t.me/batsnuff)
+- **Languages:** TypeScript, JavaScript, Python
+- **Web:** React, HTML, CSS, Vite, PWA
+- **Systems:** Linux, Git/GitHub
 
-Dziękuję za odwiedzenie mojego profilu! 🌟
+## 📂 Featured projects
 
+- 🎲 [dungeon-yahtzee](https://github.com/batsnuff/dungeon-yahtzee) — roguelike dice game: Yahtzee mechanics meet dungeon crawling (React, Vite, PWA)
+- ✅ [daily-addicts-checklist](https://github.com/batsnuff/daily-addicts-checklist) — daily habit/checklist PWA
+- 📄 [my-coded-CV](https://github.com/batsnuff/my-coded-CV) — interactive CV in React with dark/light theme and PL/EN switch
+- 🔌 [testing-skills-overview-postman](https://github.com/batsnuff/testing-skills-overview-postman) — Postman collections for REST API testing
+- 🧾 [qa-portfolio](https://github.com/batsnuff/qa-portfolio) — test plan, test cases and bug-report templates based on my own game
 
-<a href="https://app.daily.dev/bts"><img src="https://api.daily.dev/devcards/v2/dZElVdoez9pwFwvdNhIyL.png?type=wide&r=3eh" width="652" alt="Milosz's Dev Card"/></a>
+## 🎮 Beyond work
+
+Games (Pokémon, roguelikes, dice games), music — Polish rap, drum & bass, metal — and building small AI-powered tools. I write songs and play guitar, too.
+
+## 📫 Contact
+
+- LinkedIn: [Miłosz Szczepaniak](https://www.linkedin.com/in/mi%C5%82osz-szczepaniak-1708b9178/)
+- Telegram: [@batsnuff](https://t.me/batsnuff)
